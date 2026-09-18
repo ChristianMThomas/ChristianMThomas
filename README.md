@@ -1,63 +1,48 @@
-<h1 align="center">👋 Hi, I'm Christian Thomas</h1>
-<h3 align="center">💻 Software Engineer | 🎯 Full-Stack Developer | 🌐 Web App Builder</h3>
+# Christian Thomas
 
-<p align="center">
-  Turning imagination into scalable, deployable solutions across the full stack.
-</p>
+Software Engineering Student · Full-Stack Developer
 
----
+I build full-stack web and mobile applications, from backend architecture to frontend interfaces. Currently a software engineering student at Mercer University, and co-founder of Spidr, a pre-launch social app.
 
-### 🚀 About Me
+**Currently seeking Software Engineering Internship opportunities** — open to remote roles, or on-site in Georgia and New Jersey.
 
-I'm passionate about designing intuitive web applications and solving tough technical puzzles. Whether it's crafting pixel-perfect interfaces or implementing secure backend flows, I thrive on bringing ideas to life through clean, efficient code.
+-----
 
----
+## Tech Stack
 
-### 🧰 Languages & Tools
+**Languages:** JavaScript, TypeScript, Java, HTML/CSS
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-Experienced-orange" />
-  <img src="https://img.shields.io/badge/CSS3-Styled-blue" />
-  <img src="https://img.shields.io/badge/JavaScript-Dynamic-yellow" />
-  <img src="https://img.shields.io/badge/React-Interactive-blueviolet" />
-  <img src="https://img.shields.io/badge/Node.js-Backend-green" />
-  <img src="https://img.shields.io/badge/Java-OOP-red" />
-  <img src="https://img.shields.io/badge/SpringBoot-Secure-darkgreen" />
-  <img src="https://img.shields.io/badge/Git-Version%20Control-black" />
-  <img src="https://img.shields.io/badge/Supabase-Realtime-teal" />
-</p>
+**Frontend:** React, Next.js, React Native (Expo), Vite
 
----
+**Backend:** Node.js, Spring Boot, FastAPI
 
-### 📌 Pinned Projects
+**Data & Infra:** PostgreSQL, MongoDB, Supabase, Firebase, Railway, AWS
 
-- 🎬 *SeatFlix**  
-  A sleek movie database built with React and third-party APIs. Browse, search, and explore your favorite films.
+**Other:** Git, WebRTC, JWT/OAuth authentication
 
-- 🕵️‍♂️ **Mafia Madness**  
-  A web-based party game inspired by Mafia. Real-time multiplayer built using React and Node.js—strategy meets storytelling.
+-----
 
----
+## Featured Projects
 
-### 🌱 Currently Exploring
+**[Spidr](https://spidrapp.com)**
+Pre-launch multi-platform social app (iOS, Android, web, desktop). Built across a Next.js/Vite web client, Expo React Native mobile app, and Electron desktop app, backed by Spring Boot, Node.js, and FastAPI services. Currently in closed beta, with public launch planned for October 2026.
 
-- 📦 Supabase for backend as a service (BaaS)
-- 🔐 Spring Security & JWT authentication
-- 🎨 UI/UX animations in React
-- 📊 Deployment workflows & CI/CD integration
+**Timenest**
+A shift management app for scheduling and tracking work hours, built with Spring Boot and Next.js, deployed on Railway.
 
----
+-----
 
+## Background
 
-### 🤝 Let’s Connect
+- Software Engineering student at Mercer University
+- Associate degree in Computer Programming, Central Georgia Technical College
+- AWS Cloud Practitioner certified
+- ~4 years of programming experience
 
-Got a cool idea, a dev challenge, or just want to geek out about tech?  
-I'm always up for collaborating and learning from others.
+-----
 
-📫 [Reach me via LinkedIn](https://www.linkedin.com/in/christian-thomas-481b53330/)
+## Connect
 
----
-
-> “Good software is crafted, not just coded.”
-
-
+- LinkedIn: [linkedin.com/in/christian-thomas-481b53330](https://www.linkedin.com/in/christian-thomas-481b53330/)
+- GitHub: [@ChristianMThomas](https://github.com/ChristianMThomas)
+- Email: [christhomas0634@gmail.com](mailto:christhomas0634@gmail.com)
