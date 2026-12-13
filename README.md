@@ -26,4 +26,4 @@ Built with Next.js/Vite, Expo React Native, and Electron on Spring Boot, Node.js
 - ~6 years of programming experience
 
 ## Connect
-[LinkedIn](https://www.linkedin.com/in/christian-thomas-481b53330/) · [Email](mailto:christhomas0634@gmail.com) · [TikTok](https://www.tiktok.com/@chriswhocodes_) · [Instagram]([INSTAGRAM_URL](https://www.instagram.com/chriswhocodes_))
+[LinkedIn](https://www.linkedin.com/in/christian-thomas-481b53330/) · [Email](mailto:christhomas0634@gmail.com) · [TikTok](https://www.tiktok.com/@chriswhocodes_) · [Instagram](https://www.instagram.com/chriswhocodes_)
